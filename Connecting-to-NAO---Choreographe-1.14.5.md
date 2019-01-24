@@ -13,4 +13,6 @@ ii) Set the router to WLAN mode. NAO will automatically connect to the router.
 ### C) Laptop wired directly to NAO
 i) Plug the Ethernet cable into both NAO and the laptop  
 
-After this NAO _should_ appear in Choreographe, though will occasionally disconnect sporadically.
+After this NAO _should_ appear in Choreographe, though will occasionally disconnect sporadically.  
+It will have both a local and a wireless address - use the wireless in case B, else use the wired.
+(The IP's currently are 192.168.1.2 for local, 192.168.1.3 for wireless)
