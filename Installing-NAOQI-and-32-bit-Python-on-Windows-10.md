@@ -1,12 +1,12 @@
 To get the NAOQI SDK working on my computer I first had to create a new environment on anaconda for a 32 bit 2.7.15 version of python. This can be done in the Conda prompt using:
 
-`set CONDA_FORCE_32BIT=1
-conda create -n py27_32 python=2.7`
+`set CONDA_FORCE_32BIT=1 `  
+`conda create -n py27_32 python=2.7`
 
 and activating it either on Anaconda or in the prompt using   
 
-`set CONDA_FORCE_32BIT=1  
-activate py27_32`
+`set CONDA_FORCE_32BIT=1`  
+`activate py27_32`
 
 It's also worth typing in 
 `conda install anaconda`
