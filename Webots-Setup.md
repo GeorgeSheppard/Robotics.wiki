@@ -28,7 +28,8 @@ First navigate to  '/usr/share/applications'
 Then create a custom desktop file  
 > `sudo nano webots.desktop`  
 
-In this file add the following: (Replacing the directory to whatever yours is, last webots is the executable file webots, doesn't need .sh)
+In this file add the following: (Replacing the directory to whatever yours is, last webots is the executable file webots, doesn't need .sh)  
+
 [Desktop Entry]  
 Name=Webots  
 Exec=/home/george/Documents/webots-R2019a-x86-64/webots/webots  
