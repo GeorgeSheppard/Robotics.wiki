@@ -19,7 +19,7 @@ Once extracted navigate to the root directory of the project, for me:
 Then run webots with: (WARNING: THIS WILL EAT UP YOUR RAM CLOSE OTHER APPLICATIONS FIRST)  
 > `./webots`  
 
-This should start up a graphical interface. There is a better way of installing that is much cleaner than this but requires more effort and I don't know how to do it.  
+This should start up a graphical interface. After this works can proceed with Optional section for a better startup mechanism.
 
 ## Optional: Adding Webots to application list  
 First navigate to  '/usr/share/applications'  
