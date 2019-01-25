@@ -21,7 +21,7 @@ Then run webots with: (WARNING: THIS WILL EAT UP YOUR RAM CLOSE OTHER APPLICATIO
 
 This should start up a graphical interface. There is a better way of installing that is much cleaner than this but requires more effort and I don't know how to do it.  
 
-Optional: Adding Webots to application list  
+## Optional: Adding Webots to application list  
 First navigate to  '/usr/share/applications'  
 > `cd ../../usr/share/applications`  
 
