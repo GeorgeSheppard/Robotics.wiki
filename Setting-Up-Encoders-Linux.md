@@ -10,5 +10,9 @@ git clone https://github.com/apmorton/pyhidapi.git
 
 > `python2.7 setup.py install`  
 
+Install Hidapi:
+Follow tutorial on  
+https://github.com/signal11/hidapi
+
 
 
