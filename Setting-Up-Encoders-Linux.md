@@ -41,7 +41,20 @@ If everything is setup as expected then your directory should look like this:
 |   |   +-- device.pyc  
 |   |   +-- commands.py    
 |   |   +-- commands.pyc  
-```
+```  
+
+To check the installation is setup correctly run the following from the same level as the hingeencoder file:  
+> `python2.7`  
+
+Then inside the interactive terminal:  
+> `import sys`  
+> `sys.path.insert(1, 'hidlibs')`  
+> `from mcp2210 import MCP2210`  
+> `import hid`  
+> `hid.enumerate()`    
+
+There should be no errors, and the enumerate should list all devices connected.
+
 
 ## Udev rules:  
 To allow your pc to talk to the device you need to add a Udev rule, so first change directory to where udev rules are on your pc, for Ubuntu this was:    
@@ -51,7 +64,7 @@ Then create a new file to place the rule into:
 > `sudo nano 10-local.rules`  
 
 Inside this file place the following:  
-ACTION=="add", ATTRS{idVendor}=="04d8", ATTRS{idProduct}=="00de", MODE="0666"  
+> `ACTION=="add", ATTRS{idVendor}=="04d8", ATTRS{idProduct}=="00de", MODE="0666"`  
 
 The idVendor and idProduct are the product and vendor id and can be changed for allowing different devices.
 
