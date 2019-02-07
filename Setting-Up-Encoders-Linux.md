@@ -1,4 +1,9 @@
 # Bottom Encoders  
+
+**This doesn't work, so don't bother doing this.**
+
+
+  
 ## Install Hidapi:
 Full tutorial on    
 https://github.com/signal11/hidapi  
