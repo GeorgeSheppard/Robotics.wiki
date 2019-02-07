@@ -22,6 +22,15 @@ Then this:
 > `make`  
 > `make install`  
 
+**May need this, not sure:**  
+Not sure if this makes a difference or not, but may need to link the shared objects, first check where Hidapi is installed, for me in /usr/local/lib, in this directory the shared objects associated with Hidapi can be found.  
+First check that this directory is included in the path, I added this:  
+> `export LD_LIBRARY_PATH=/usr/local/lib`  
+
+Then connect the libraries via:  
+> `sudo ldconfig`  
+
+
 ## Install MCP2210:  
 Take a folder named 'hidlibs' from the lab computer, it should contain two subfolders named 'hid' and 'mcp2210'.  
 Place this folder alongside the script you are running that needs to access it, aka hingeencoder.py. This is important as other versions of hid and mcp2210 are not modified so will **not** work.  
