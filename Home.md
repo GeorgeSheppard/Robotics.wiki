@@ -1,3 +1,3 @@
 Welcome to the Robotics wiki!
 
-Please add in what you do to solve various problems as you go along, will make the report writing a lot better and we will get a better mark. Feel free to create pages on whatever you are working on.
+This contains a lot of the information on how to get the project up and running in a short amount of time. This project should just plug and play by cloning it onto the lab pc and then setting up the hinge encoders as outlined in the tutorial. The interfaces in Code should give a clear guide as to how the robot, and the encoders function.
