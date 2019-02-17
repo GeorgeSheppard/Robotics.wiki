@@ -6,7 +6,7 @@ To connect to the bottom encoders just connect the circuit board on the bottom o
 # Top Encoder  
 To connect the top encoder there is a box containing a component that interfaces with it. This box should be powered using the power supply also in the lab with 6.5 V (any less will give false readings). This box can then be connected to the pc, once again will need the correct libraries but these are contained in the /hidlibs/ folder.
 
-# On your own pc  
+# On your own pc (linux)  
 # Bottom Encoders  
 
 **This doesn't work fully work, I would advise to not do this as it will just wind you up.**  
